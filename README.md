@@ -24,6 +24,18 @@ MIT 18.06SC 线性代数（Fall 2011，Gilbert Strang）学习笔记与 Python �
 - matplotlib 官方文档：<https://matplotlib.org/stable/> 。入门看 Tutorials，函数查 API Reference。
 - NumPy 与 matplotlib 不单独开课，跟着线性代数每讲的实际需要现学现查。
 
+### 环境安装
+
+代码依赖 NumPy 与 matplotlib，装在仓库自己的虚拟环境里，不污染系统 Python。首次使用：
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+```
+
+以后每次开终端，先 `source .venv/bin/activate` 激活再运行代码。requirements.txt 只列直接依赖，间接依赖由 pip 自动处理。
+
 ## 学习方法
 
 每讲先看 lecture 视频，再手写完成习题，最后用代码验证答案。手写推导是主体，代码仅用于核对结果和绘制图形。笔记记录关键概念与结论，不追求逐字完整。
@@ -34,4 +46,4 @@ MIT 18.06SC 线性代数（Fall 2011，Gilbert Strang）学习笔记与 Python �
 
 ## 版权说明
 
-本仓库包含我个人的笔记与代码，也可能收录少量 MIT OpenCourseWare 18.06SC 的课程材料（如讲义、习题）用于学习对照。课程材料版权归 MIT OpenCourseWare，遵循 CC BY-NC-SA 4.0 许可，转载时保留出处。教材《Introduction to Linear Algebra》版权归出版商所有。
+本仓库包含我个人的笔记与代码，也可能收录少量 MIT OpenCourseWare 18.06SC 的课程材料（如讲义、习题）用于学习对照。课程材料版权归 MIT OpenCourseWare，遵循 CC BY-NC-SA 4.0 许可，转载时保留出处。教材《Introduction to Linear Algebra》版权归出版商所有，本仓库未收录，本地放在 textbook/ 并已 gitignore。
